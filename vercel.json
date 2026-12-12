@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/:code([A-Za-z2-9]{6})",
+      "destination": "/index.html"
+    }
+  ]
+}
